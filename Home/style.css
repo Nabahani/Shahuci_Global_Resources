@@ -1,0 +1,294 @@
+html,
+body {
+    overflow-x: hidden;
+}
+
+.navbar {
+    box-shadow: 0 1px 10px rgba(0, 0, 0, .1);
+}
+
+li.nav-item {
+    font-size: 15px;
+    margin-right: 15px;
+}
+
+li.nav-item a {
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(68, 68, 136);
+    transition: color .3s ease;
+}
+
+li.nav-item a:hover {
+    color: rgb(13, 110, 253);
+}
+
+li.nav-item a:active {
+    color: rgb(13, 110, 253);
+}
+
+#logo {
+    width: 165px;
+}
+
+section {
+    padding: 60px 0;
+}
+
+section#main {
+    background-color: aliceblue;
+}
+
+.heading {
+    color: rgb(18, 18, 100);
+    font-weight: 600;
+}
+
+#intro {
+    font-size: 25px;
+    font-weight: 400;
+}
+
+#span1 {
+    display: block;
+    font-size: 15px;
+    color: rgb(88, 88, 255);
+    font-weight: 500;
+    letter-spacing: .6px;
+}
+
+.offer {
+    color: rgb(36, 36, 119);
+    font-weight: 500;
+    font-size: 19px;
+    box-shadow: 1px 1px 15px rgba(0, 0, 0, .1);
+}
+
+.bi-check-square-fill {
+    font-size: 28px;
+    color: rgb(208, 208, 255);
+    transition: color .3s;
+    margin-right: 8px;
+}
+
+.offer:hover .bi-check-square-fill {
+    color: rgb(64, 64, 255);
+}
+
+div.values {
+    box-shadow: 1px 1px 5px rgba(0, 0, 0, .1);
+}
+
+div.values:hover {
+    transition: box-shadow .3s;
+    box-shadow: 1px 1px 30px rgba(0, 0, 0, .1);
+}
+
+div.values:hover img {
+    transform: scale(0.9);
+    transition: .3s transform ease;
+}
+
+.card-text {
+    font-weight: bold;
+    font-size: 25px;
+    letter-spacing: 1px;
+    color: rgb(65, 65, 105);
+    white-space: nowrap;
+}
+
+div.solution {
+    border-bottom: 3px solid #3fdd00;
+    transition: background-color .3s ease;
+    color: rgb(59, 59, 59);
+}
+
+div.solution:hover {
+    background-color: #3fdd00;
+    color: white;
+}
+
+.bi-chat-square-dots {
+    color: #3fdd00;
+    background-color: #b6ffaf;
+    padding: 20px;
+}
+
+div.solution:hover .bi-chat-square-dots,
+div#s2:hover .bi-chat-square-dots,
+div#s3:hover .bi-chat-square-dots,
+div#s4:hover .bi-chat-square-dots,
+div#s5:hover .bi-chat-square-dots,
+div#s6:hover .bi-chat-square-dots {
+    background-color: white;
+}
+
+div#s2,
+div#s4 {
+    border-color: rgb(255, 145, 0);
+}
+
+div#s2:hover,
+div#s4:hover {
+    background-color: rgb(255, 145, 0);
+}
+
+div#s2 .bi-chat-square-dots,
+div#s4 .bi-chat-square-dots {
+    color: rgb(255, 145, 0);
+    background-color: rgb(255, 224, 166);
+}
+
+div#s3 {
+    border-color: rgb(93, 157, 252);
+}
+
+div#s3:hover {
+    background-color: rgb(93, 157, 252);
+}
+
+div#s3 .bi-chat-square-dots {
+    color: rgb(93, 157, 252);
+    background-color: rgb(204, 224, 255);
+}
+
+div#s5,
+div#s6 {
+    border-color: rgb(185, 0, 185);
+}
+
+div#s5:hover,
+div#s6:hover {
+    background-color: rgb(185, 0, 185);
+}
+
+div#s5 .bi-chat-square-dots,
+div#s6 .bi-chat-square-dots {
+    color: rgb(185, 0, 185);
+    background-color: rgb(255, 221, 255);
+}
+
+#img {
+    width: 11rem;
+}
+
+div.icons a {
+    color: rgb(140, 162, 194);
+    margin-right: 10px;
+    text-decoration: none;
+    transition: color .3s ease;
+}
+
+div.icons a:hover {
+    color: rgb(34, 57, 94);
+}
+
+h4.header {
+    font-size: 17px;
+    text-transform: uppercase;
+    color: rgb(26, 44, 102);
+}
+
+ul {
+    padding: 5px 10px;
+}
+
+li.mark {
+    background-color: transparent;
+    margin: 0;
+    padding: 1px 2px;
+}
+
+li.mark::marker {
+    content: ">";
+    color: rgb(219, 237, 252);
+}
+
+li.mark a {
+    display: block;
+    text-decoration: none;
+    color: rgb(42, 57, 153);
+    font-size: 15px;
+    line-height: 17px;
+    margin-bottom: 4px;
+}
+
+.icon {
+    position: absolute;
+    right: 35px;
+    transition: right .3s ease;
+}
+
+.father:hover .icon {
+    right: 28px;
+}
+
+.paragraph {
+    font-size: 1.1rem;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    color: rgb(15, 32, 107);
+}
+
+.add-shadow {
+    box-shadow: 1px 1px 30px rgba(0, 0, 0, .1);
+}
+
+#scroll {
+    position: fixed;
+    bottom: 15px;
+    right: 15px;
+    z-index: 99;
+    background-color: rgb(64, 64, 255);
+    color: white;
+    padding: 10px 13px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: background-color .3s ease;
+}
+
+#scroll:hover {
+    background-color: rgb(110, 110, 255);
+}
+
+section.add {
+    margin-top: 5.5rem;
+    padding-bottom: 0;
+}
+
+p.news {
+    text-align: justify;
+    line-height: 1.05;
+    margin-bottom: 36px;
+    font-size: 1.25rem;
+}
+
+.mother {
+    background-color: rgb(250, 252, 255);
+    border-radius: 5px;
+}
+
+.mother i {
+    font-size: 1.9rem;
+    color: rgb(64, 64, 255);
+}
+
+.mother h5 {
+    font-size: 1.02rem;
+    color: rgb(15, 32, 107);
+}
+
+.mother p {
+    font-size: 14.5px;
+    margin-top: 15px;
+}
+
+.mother input,
+textarea {
+    font-size: 14.5px;
+    padding: 12px;
+}
+
+.mother input::placeholder,
+textarea::placeholder {
+    font-size: 14.5px;
+}
